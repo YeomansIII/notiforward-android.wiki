@@ -47,6 +47,7 @@
 
 ## Step 2: Login to your database on your devices
 - Android App Login
+- Ensure that you enable 'Notification Access' for the Notiforward app in your devices settings, if you don't do this, then the app will not be able to listen for your notifications.
 
 ![Android app login](http://i.imgur.com/7m5kpE0.png)
 
