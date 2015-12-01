@@ -1,7 +1,7 @@
 # How to set up Notiforward
 
 ## Step 1: Create a Firebase Database
-1. Create a Firebase account (Sign up with Google Login)
+1. Create a [Firebase account](https://www.firebase.com/) (Sign up with Google Login)
 
     ![Firebase homepage](https://i.imgur.com/n4xrL2F.png)
 
